@@ -8,7 +8,7 @@ apache2-threaded-dev libapr1-dev libaprutil1-dev libyaml-dev postfix festival li
 
 + Install ruby
 
-You can have vary options to install ruby with RVM or rbenv. But here I decide to show you the installation with rbenv, which is popular ruby package manager.
+You can have vary options to install ruby with [RVM](https://rvm.io/) or [rbenv](https://github.com/rbenv/rbenv). But here I decide to show you the installation with [rbenv](https://github.com/rbenv/rbenv), which is popular ruby package manager.
 ```
 cd
 git clone git://github.com/sstephenson/rbenv.git .rbenv
